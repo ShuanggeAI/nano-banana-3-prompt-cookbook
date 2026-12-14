@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nano Banana 3 Prompt Cookbook — 8K, Transparent PNG &amp; Layer Workflows</title>
+    <meta
+      name="description"
+      content="Open-source prompt engineering cookbook for Nano Banana 3 covering native RGBA transparent PNG cutouts, editable layer splitting, SVG-style vector stickers, and 8K commercial product photography."
+    />
+    <meta property="og:title" content="Nano Banana 3 Prompt Cookbook &amp; Tool Workflows" />
+    <meta
+      property="og:description"
+      content="Copy-ready prompts for 8K product visuals, halo-free RGBA transparent PNGs, layer splitting, and vector-style stickers."
+    />
+    <meta property="og:type" content="website" />
+    <style>
+      :root {
+        --bg: #0a0b0f;
+        --panel: #13151e;
+        --border: #262938;
+        --text: #f0f2f8;
+        --muted: #9aa2b8;
+        --accent: #facc15;
+        --accent-soft: rgba(250, 204, 21, 0.13);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+      }
+      .wrap {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 40px 20px 80px;
+      }
+      header {
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 28px;
+        margin-bottom: 32px;
+      }
+      .badge {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+        background: var(--accent-soft);
+        color: var(--accent);
+        border: 1px solid rgba(250, 204, 21, 0.35);
+      }
+      h1 {
+        font-size: 32px;
+        line-height: 1.25;
+        margin: 14px 0 12px;
+      }
+      h2 {
+        font-size: 21px;
+        margin: 36px 0 14px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid var(--border);
+      }
+      h3 {
+        font-size: 16px;
+        margin: 0 0 8px;
+        color: #fff;
+      }
+      p { color: var(--muted); margin: 0 0 14px; }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 14px;
+        margin: 18px 0 28px;
+      }
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 18px;
+      }
+      .prompt-card {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 18px;
+        margin-bottom: 14px;
+      }
+      .prompt-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 8px;
+      }
+      .meta {
+        font-size: 12px;
+        color: var(--muted);
+      }
+      pre {
+        margin: 0;
+        white-space: pre-wrap;
+        word-break: break-word;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 13px;
+        color: #e2e6f3;
+        background: #0d0f17;
+        border: 1px solid #1d2030;
+        border-radius: 8px;
+        padding: 12px;
+      }
+      button.copy {
+        background: var(--accent-soft);
+        color: var(--accent);
+        border: 1px solid rgba(250, 204, 21, 0.4);
+        border-radius: 8px;
+        padding: 5px 11px;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button.copy:hover { background: rgba(250, 204, 21, 0.24); }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        overflow: hidden;
+        font-size: 14px;
+      }
+      th, td {
+        padding: 11px 14px;
+        border-bottom: 1px solid var(--border);
+        text-align: left;
+      }
+      th { color: #fff; background: #171a26; }
+      td { color: var(--muted); }
+      footer {
+        margin-top: 48px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border);
+        font-size: 13px;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <span class="badge">Nano Banana 3 · Open Prompt Cookbook · Updated Dec 2026</span>
+        <h1>Nano Banana 3 Commercial Prompt Cookbook</h1>
+        <p>
+          Production-tested prompt blueprints for 8K e-commerce photography, halo-free transparent RGBA PNGs,
+          layer-splittable layouts, and crisp vector-style stickers. Run any preset in the
+          <a href="https://nanobanana3generator.com">Nano Banana 3 Online Studio</a> or view the
+          <a href="https://nanobanana3generator.com/ja">Nano Banana 3 日本語ガイド (Japanese)</a>.
+        </p>
+      </header>
+
+      <main>
+        <h2>Specialized Production Workflows</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Layer Decomposition &amp; Editing</h3>
+            <p>
+              Separate foreground products, backgrounds, and typography cleanly with the
+              <a href="https://nanobanana3generator.com/tools/layer-splitter">AI Layer Splitter &amp; layer editor workflow</a>.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Vector-Style Marks &amp; Die-Cut Stickers</h3>
+            <p>
+              Produce flat-path transparent PNG graphics ready for clean SVG tracing using the
+              <a href="https://nanobanana3generator.com/tools/svg-sticker-generator">SVG-style vector &amp; die-cut sticker generator</a>.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Native RGBA Alpha Cutouts</h3>
+            <p>
+              Eliminate jagged white edges on glass, fur, and reflections via the
+              <a href="https://nanobanana3generator.com/tools/transparent-png">native RGBA transparent PNG cutout workflow</a>.
+            </p>
+          </article>
+          <article class="card">
+            <h3>8K Upscaling &amp; Model Upgrades</h3>
+            <p>
+              Inspect print-grade sharpening in the
+              <a href="https://nanobanana3generator.com/tools/8k-upscaler">8K commercial upscaler workflow</a> and see
+              what changed in the
+              <a href="https://nanobanana3generator.com/compare/nano-banana-3-vs-nano-banana-2">Nano Banana 3 vs Nano Banana 2 comparison</a>.
+            </p>
+          </article>
+        </div>
+
+        <h2>Copy-Ready Commercial Prompt Templates</h2>
+
+        <div class="prompt-card">
+          <div class="prompt-head">
+            <div>
+              <h3>1. Translucent Frosted Glass Serum Bottle (Native RGBA Cutout)</h3>
+              <div class="meta">Tool: Transparent PNG · 1:1 · 2K · PNG (Alpha) · 6 Credits</div>
+            </div>
+            <button class="copy" onclick="copyPrompt(this)">Copy Prompt</button>
+          </div>
+          <pre>Studio packshot of an amber frosted-glass botanical serum dropper bottle with matte black cap and minimalist cream cotton paper label cleanly embossed "SOLIS", centered with crisp studio edge lighting, completely isolated on a true transparent RGBA background, zero drop shadow, zero white halo artifacts.</pre>
+        </div>
+
+        <div class="prompt-card">
+          <div class="prompt-head">
+            <div>
+              <h3>2. Layer-Splittable Swiss Editorial Launch Poster</h3>
+              <div class="meta">Tool: Layer Splitter · 3:4 · 2K · PNG · 6 Credits</div>
+            </div>
+            <button class="copy" onclick="copyPrompt(this)">Copy Prompt</button>
+          </div>
+          <pre>Minimalist Swiss exhibition poster layout engineered for clean layer separation: deep matte slate-charcoal background, floating ceramic minimalist espresso cup centered in soft directional light, razor-sharp sans-serif headline "ATELIER 26" in warm ivory at the top margin and small metadata line "ZURICH · DEC 2026" at the bottom, zero overlapping clutter between text and hero object.</pre>
+        </div>
+
+        <div class="prompt-card">
+          <div class="prompt-head">
+            <div>
+              <h3>3. Clean Die-Cut Vinyl Sticker Pack (Trace-Ready Flat Paths)</h3>
+              <div class="meta">Tool: SVG Sticker Generator · 1:1 · 2K · Transparent PNG · 6 Credits</div>
+            </div>
+            <button class="copy" onclick="copyPrompt(this)">Copy Prompt</button>
+          </div>
+          <pre>Single bold die-cut vinyl sticker illustration of a retro golden banana spacecraft emblem, crisp uniform white die-cut border, flat solid vector color fills with high contrast dark ink outlines, zero blurry gradients or photorealistic noise, centered on a pure transparent PNG background ready for instant vector SVG tracing.</pre>
+        </div>
+
+        <div class="prompt-card">
+          <div class="prompt-head">
+            <div>
+              <h3>4. 8K Luxury Sneaker Commercial Macro Render</h3>
+              <div class="meta">Tool: 8K Upscaler · 16:9 · 4K/8K · PNG</div>
+            </div>
+            <button class="copy" onclick="copyPrompt(this)">Copy Prompt</button>
+          </div>
+          <pre>8K commercial product photography of an avant-garde ceramic-white and translucent-amber running sneaker suspended at a dynamic 20-degree angle above wet dark basalt stone, razor-sharp woven knit mesh micro-texture, subtle warm rim light catching translucent sole ridges, medium-format Hasselblad 120mm macro lens clarity.</pre>
+        </div>
+
+        <h2>Resolution &amp; Credit Quick Reference</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Output Tier</th>
+              <th>Best Use Case</th>
+              <th>Format</th>
+              <th>Credits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1K Fast Draft</td>
+              <td>Prompt layout &amp; typography check</td>
+              <td>PNG / JPG / Transparent PNG</td>
+              <td>4 credits</td>
+            </tr>
+            <tr>
+              <td>2K Production</td>
+              <td>E-commerce hero, transparent cutouts, stickers</td>
+              <td>PNG / JPG / Transparent PNG</td>
+              <td>6 credits</td>
+            </tr>
+            <tr>
+              <td>4K / 8K Commercial</td>
+              <td>Print campaigns, billboards, macro packaging</td>
+              <td>PNG / JPG</td>
+              <td>10–16 credits</td>
+            </tr>
+          </tbody>
+        </table>
+      </main>
+
+      <footer>
+        Maintained on GitHub at
+        <a href="https://github.com/ShuanggeAI/nano-banana-3-prompt-cookbook">ShuanggeAI/nano-banana-3-prompt-cookbook</a>
+        · MIT License · Open prompt reference for Nano Banana 3 designers and developers.
+      </footer>
+    </div>
+
+    <script>
+      function copyPrompt(btn) {
+        var pre = btn.closest('.prompt-card').querySelector('pre');
+        navigator.clipboard.writeText(pre.textContent.trim()).then(function () {
+          var prev = btn.textContent;
+          btn.textContent = 'Copied!';
+          setTimeout(function () { btn.textContent = prev; }, 1400);
+        });
+      }
+    </script>
+  </body>
+</html>
