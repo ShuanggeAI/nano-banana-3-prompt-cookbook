@@ -1,5 +1,7 @@
 # Nano Banana 3 Prompt Cookbook (8K, Transparent PNG, Layers & Typography)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-shuanggeai-nano-banana-3-prompt-cookbook-d640e7e0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-shuanggeai-nano-banana-3-prompt-cookbook-d640e7e0)
+
 A curated, production-tested prompt engineering handbook for **Nano Banana 3** covering 8K commercial product photography, clean native transparent RGBA PNG cutouts, editable multi-layer scenes, relighting, and crisp in-image typography.
 
 > Live browser studio: **[Nano Banana 3 Generator](https://nanobanana3generator.com)** — supports 8K output, native transparent PNG, and layer workflows.
